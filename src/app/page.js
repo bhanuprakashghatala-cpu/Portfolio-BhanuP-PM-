@@ -5,7 +5,7 @@ const email='bhanuprakashghatala@gmail.com';
 const linkedin='https://www.linkedin.com/in/bhanu-prakash-6ab444213/';
 const resume='/BhanuPrakash-Ghatala-Resume.pdf';
 const nav=[['work','Work'],['about','About'],['skills','Skills'],['record','Experience'],['contact','Contact']];
-const stats=[['50+','sponsor and vendor partnerships closed'],['₹20L+','sponsorship secured by the corporate team'],['15+','emerging AI products evaluated'],['200+','DSA problems solved']];
+const stats=[['50+','sponsor and vendor partnerships closed'],['₹20L+','sponsorship secured by the corporate team'],['15+','emerging AI products evaluated'],['300+','DSA problems solved']];
 const thinking={discover:'Sit with the mess. I use research, interviews and competitive context to understand the real job-to-be-done.',decide:'Make the trade-off visible. I weigh user value, business impact, effort and risk before choosing what matters now.',ship:'Bring people with you. I turn decisions into clear requirements, align stakeholders and keep execution moving.'};
 const projects=[
  {id:'01',name:'WhatsApp Pay',type:'FINTECH · PRODUCT CASE STUDY',desc:'Making payments feel native to conversations — exploring how discovery, trust and repeat usage can improve a chat-led payment experience.',tags:['Product discovery','User journey','PRD','Activation','Trust'],href:'https://whatsapp-pay-case-study-oerv.vercel.app/',mark:'₹'},
