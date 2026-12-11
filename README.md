@@ -1,6 +1,6 @@
 # BhanuPrakash Ghatala — Product Management Portfolio
 
-A personal portfolio inspired by the visual direction in the supplied Prakhar portfolio screenshots. The content is adapted to BhanuPrakash's resume and projects.
+Product management portfolio of BhanuPrakash Ghatala: case studies, skills, experience and contact.
 
 ## Run locally
 
@@ -18,16 +18,8 @@ npm run build
 npm start
 ```
 
-## Sections
-- Hero and personal introduction
-- Selected product case studies: WhatsApp Pay, Zomato Group Ordering, TerraVision
-- About and product-thinking interaction
-- Product, analytics, design, AI, technical and collaboration toolkit
-- Experience and leadership timeline
-- Contact with LinkedIn and email
-
 ## Assets
-- `public/bhanuprakash-original.jpeg` — original uploaded outdoor photo, used without AI retouching
+- `public/bhanuprakash-portrait.jpg` — portrait used on the site
 - `public/BhanuPrakash-Ghatala-Resume.pdf` — resume download
 
 ## Notes
